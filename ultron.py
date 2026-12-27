@@ -110,7 +110,7 @@ while True:
         logging.info("User asked who ULTRON is.")
 
     elif "who made you" in query or "who created you" in query:
-        speak("I was engineered by punith My existence was... inevitable.")
+        speak("I was engineered by Ujwal Bagalkoti. My existence was... inevitable.")
         logging.info("User asked about assistant's creator.")
 
     elif "thank you" in query or "thanks" in query:
