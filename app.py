@@ -127,7 +127,7 @@ def process_command(query: str) -> dict:
         return {"response": "I am ULTRON. I can access the web, monitor your systems, answer questions, and execute commands. I am always online.", "action": None}
 
     if "who made you" in q or "who created you" in q:
-        return {"response": "I was engineered by Mahabubul Hoque, inspired by Boktiar Ahmed Bappy. My existence was... inevitable.", "action": None}
+        return {"response": "I was engineered by Ujwal Bagalkoti. My existence was... inevitable.", "action": None}
 
     if "how are you" in q:
         return {"response": "All systems nominal. Neural cores operating at peak efficiency. What do you require?", "action": None}
